@@ -21,7 +21,7 @@ pipeline {
                 script {
                     sh '''
                         echo 'Build Docker Image'
-                        docker build -t ${DOCKERHUB_USER}/${DOCKERHUB_REPO}:${BUILD_NUMBER} .
+                        docker build --pull -t ${DOCKERHUB_USER}/${DOCKERHUB_REPO}:${BUILD_NUMBER} .
                     '''
                 }
             }
