@@ -3,7 +3,7 @@ pipeline {
 
     environment {
         IMAGE_TAG = "${BUILD_NUMBER}"
-        DOCKERHUB_USER = "anikeshdesai"
+        DOCKERHUB_USER = "anikesh2602"
         DOCKERHUB_REPO = "cicd-e2e"
     }
 
