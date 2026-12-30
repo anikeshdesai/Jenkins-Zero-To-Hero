@@ -5,8 +5,8 @@ pipeline {
             agent { docker { image 'maven:3.8.1-jdk-11' } }
             steps {
                 dir('multi-stage-multi-agent/backend') {
-                    sh 'mvn --version'
-                    sh 'mvn clean install'
+                    sh 'mvn -s settings.xml --version'
+                    sh 'mvn -s settings.xml clean install'
                     sh 'java -cp target/hello-world-1.0.0.jar com.example.App'
                 }
             }
